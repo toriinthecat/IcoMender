@@ -1,0 +1,17 @@
+dist/
+
+# Notes and the old version: local only
+docs/
+old-v3/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.secret
+*.key
+keys/
